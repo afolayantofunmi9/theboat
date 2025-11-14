@@ -1,0 +1,220 @@
+.trustpilot {
+  font-weight: bold;
+  color: #00b67a;
+}
+
+.header-rating {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* LEFT -> extreme left | RIGHT -> extreme right */
+  width: 100%;                    /* full width */
+  padding: 10px;
+  font-family: Arial, sans-serif;
+}
+
+.left-logo img {
+  height: 35px;
+}
+
+.right-rating {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 16px;
+}
+
+.star {
+  font-size: 18px;
+  color: #00b67a; /* Green star */
+}
+
+.trustpilot {
+  font-weight: bold;
+  color: black;
+}
+
+/* Domain Banner */
+.domain-banner {
+  background-color: #000000;
+  padding: 100px;
+  width: 100%;
+  color: white;
+  font-family: Arial, sans-serif;
+  position: relative;
+  z-index: 1;
+  margin-top: 70px;
+}
+
+.domain-text p {
+  margin: 0;
+  font-size: 40px;
+  font-weight: 700;
+}
+
+.domain-text h2 {
+  margin: 5px 0;
+ font-weight: bold;
+  font-size: 100px;
+}
+
+/* Features Section */
+.features-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  padding: 60px 0;
+  position: relative;
+}
+
+.features-left {
+  display: flex;
+  gap: 30px;
+}
+
+.feature-item {
+  text-align: left;
+}
+
+.feature-item img {
+  width: 100px;
+  margin-bottom: 10px;
+}
+
+.feature-item p {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* RIGHT IMAGE OVERLAP */
+.features-right {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end; /* text aligns to the right under the image */
+  margin-top: 520px;     /* ensures text is below the 500px image */
+}
+
+.features-rights img {
+  width: 500px;
+  position: absolute;
+  top: -360px;    /* controls how much it overlaps into the banner */
+  right: 0;
+  z-index: 10;
+}
+
+/* Features Section */
+.features-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  padding: 60px 0;
+  position: relative;
+}
+
+.features-left {
+  display: flex;
+  gap: 30px;
+}
+
+.feature-item {
+  text-align: left;
+}
+
+.feature-item img {
+  width: 100px;
+  margin-bottom: 10px;
+}
+
+.feature-item p {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* RIGHT IMAGE OVERLAP */
+.features-right {
+  position: relative;
+}
+
+.features-rights img {
+  width: 400px;
+  position: absolute;
+  top: -360px;    /* controls how much it overlaps into the banner */
+  right: 0;
+  z-index: 10;
+}
+
+.how-it-works {
+  padding: 60px 20px;
+  width: 100%;
+  font-family: Arial, sans-serif;
+  background-color: #f8f8f8; /* light background to separate sections */
+}
+
+.how-text h2 {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.how-text p {
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 30px;
+  text-align: left;
+}
+
+.how-subheading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 20px;
+  font-weight: 600;
+  text-align: left;
+}
+
+.go-icon {
+  font-size: 22px;
+  color: #001f4d; /* dark blue icon */
+}
+
+.footer-section {
+  display: flex;
+  justify-content: space-between; /* left on left, right on right */
+  align-items: flex-start;
+  padding: 20px 40px;
+  background-color: white;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  color: #333;
+}
+
+.footer-left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+}
+
+.footer-left img {
+  height: 35px;
+}
+
+.footer-left p {
+  margin: 0;
+  line-height: 1.4;
+}
+
+.footer-right {
+  display: flex;
+  align-items: center;
+  text-align: right;
+}
+
+.footer-right p {
+  margin: 0;
+}
